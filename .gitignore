@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+*.pdb
+*.exe
+*.zip
+*.xls*
+*.csv
+*.png
+*.jpg
+*.jpeg
+~$*
+Thumbs.db
+desktop.ini
